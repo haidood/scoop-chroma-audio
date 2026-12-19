@@ -29,12 +29,12 @@ scoop install chroma-audio-updater
 - Uninstalling with `scoop uninstall` cleanly removes the installed `.vst3` file.
 - Open your DAW (Ableton Live, FL Studio, REAPER, Cubase, Studio One, Bitwig) and run a plugin rescan.
 
-## Full 24-Plugin Chroma Audio Suite (50% Off With FOUNDER50)
+## Full 24-Plugin Chroma Audio Suite (60% Off First 20 Buyers With FIRST20)
 
-Perpetual one-time licenses -- no subscriptions, no iLok, up to 3 workstations:
+Perpetual one-time licenses -- instant `CHRM-V2` key in 1 second after Stripe checkout, no subscriptions, no iLok, up to 3 Windows workstations, 14-day money-back guarantee:
 
-- **All-Access 24-Plugin Suite ($49.50 with `FOUNDER50`, 50% off $99)**: https://chroma-cdn.chromaaudio.workers.dev/buy
-- **Single Plugins ($4.99 with `FOUNDER50`, 50% off $9.99)** & 14-day free trials: https://haidood.github.io/chroma-release/
+- **All-Access 24-Plugin Suite ($39.60 with `FIRST20`, 60% off $99)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20
+- **Single Plugins (from $3.99 with `FIRST20`)**, live WebAudio A/B demos & 14-day free trials: https://haidood.github.io/chroma-release/
 - **Free Forever VST3 Hub & DAW Setup Guides**: https://haidood.github.io/chroma-release/free-vst-plugins/
 - **Chroma Pocket & Beat Arena (Free Browser + Android Groovebox)**: https://haidood.github.io/chroma-release/pocket/
 - **GitHub Releases**: https://github.com/haidood/chroma-release/releases
