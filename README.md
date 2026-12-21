@@ -33,7 +33,7 @@ scoop install chroma-audio-updater
 
 Perpetual one-time licenses -- instant `CHRM-V2` key in 1 second after Stripe checkout, no subscriptions, no iLok, up to 3 Windows workstations, 14-day money-back guarantee:
 
-- **All-Access 24-Plugin Suite ($39.60 with `FIRST20`, 60% off $99)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FIRST20
+- **All-Access 24-Plugin Suite ($15.00 flat 48h flash with `FLASH15`, 85% off $99 -- 50 seats)**: https://buy.stripe.com/dRm7sL1zS4l86B26DZbwk00?prefilled_promo_code=FLASH15
 - **Single Plugins (from $3.99 with `FIRST20`)**, live WebAudio A/B demos & 14-day free trials: https://haidood.github.io/chroma-release/
 - **Free Forever VST3 Hub & DAW Setup Guides**: https://haidood.github.io/chroma-release/free-vst-plugins/
 - **Chroma Pocket & Beat Arena (Free Browser + Android Groovebox)**: https://haidood.github.io/chroma-release/pocket/
