@@ -36,7 +36,9 @@ scoop install chroma-audio-updater
 Perpetual one-time licenses with instant `CHRM-V2` key delivery in 1 second after Stripe checkout, zero subscriptions, zero iLok, up to 3 Windows or macOS workstations, and a 14-day money-back guarantee:
 
 - **Free Christmas All-Access Pass (Active Through 01/05/2027)**: https://chroma-cdn.chromaaudio.workers.dev/xmas
-- **Keep Forever Suite ($15.00 Flat Automatic, No Code Needed, 85% off $99, 50-Seat Cap)**: https://buy.stripe.com/5kQ3cv4M43h4e3u5zVbwk0l
+- **Complete 38-Plugin Win64 + Universal macOS Suite ($15.00 Flat Lifetime, Zero Subscription)**: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Zero-Install Browser DSP Bench (`/demo`)**: https://chroma-cdn.chromaaudio.workers.dev/demo
+- **BandLab Jan 22 Escape Kit (`/bandlab`)**: https://chroma-cdn.chromaaudio.workers.dev/bandlab
 - **Private Engineer Room Discord (Real Proven Engineers Only, No Scrubs)**: https://discord.gg/PkSZBJ6uTU
 - **Official Storefront, Live WebAudio A/B Demos & 14-Day Trials**: https://haidood.github.io/chroma-release/
 - **Free Forever VST3 Hub & DAW Setup Guides**: https://haidood.github.io/chroma-release/free-vst-plugins/
