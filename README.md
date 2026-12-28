@@ -2,7 +2,7 @@
 
 Official [Scoop](https://scoop.sh) bucket for **Chroma Audio**: native 64-bit Windows VST3/VST2 plugins written in C++ with zero signup, zero subscriptions, and zero hardware dongles.
 
-> **Free Holiday Pass (Through Jan 5):** Full access to the complete 38-plugin Win64 + macOS suite is open through January 5, 2027 with no card and no iLok required: https://chroma-cdn.chromaaudio.workers.dev/xmas
+> **Free Holiday Pass (Through Jan 5):** Full access to the complete Win64 + macOS suite is open through January 5, 2027 with no card and no iLok required: https://chroma-cdn.chromaaudio.workers.dev/xmas
 
 ## Quick Install (Windows PowerShell)
 
@@ -38,9 +38,9 @@ scoop install chroma-audio-updater
 
 All Chroma Audio licenses are perpetual offline `CHRM-V2` keys valid on up to 3 Windows or macOS workstations, with zero subscriptions, zero iLok, unrestricted 14-day zero-signup trials, and a 14-day money-back guarantee:
 
-- **5 Free Forever Plugins (`$0`)**: `ChromaWidener` (Win64 + Universal macOS), `ChromaTransientShaper`, `ChromaShave`, `ChromaMirror`, and `Chroma27`, plus Chroma Pocket: https://haidood.github.io/chroma-release/free-vst-plugins/
+- **5 Free Forever Plugins (`$0`)**: `ChromaWidener`, `Chroma27`, `ChromaMirror`, and `ChromaShave` (Win64 + Universal macOS), plus `ChromaTransientShaper` (Win64) and Chroma Pocket: https://haidood.github.io/chroma-release/free-vst-plugins/
 - **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-- **Complete 38-Plugin Win64 + macOS Suite (`$15` one-time)**: All 26 Win64 VST3/VST2 and 12 Universal macOS AUv2/VST3 plugins: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 native Windows 64-bit VST3/VST2 and 17 Universal macOS AUv2 / 16 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
 - **Free Holiday Pass (Through Jan 5)**: https://chroma-cdn.chromaaudio.workers.dev/xmas
 
 ## Direct Downloads and Links
