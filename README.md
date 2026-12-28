@@ -48,7 +48,7 @@ All Chroma Audio licenses are perpetual offline `CHRM-V2` keys valid on up to 3 
 
 - **5 Free Forever Plugins (`$0`)**: `ChromaWidener`, `ChromaTransientShaper`, `ChromaShave`, `ChromaMirror`, and `Chroma27` (all 5 on both Win64 and Universal macOS AUv2 + VST3), plus Chroma Pocket: https://haidood.github.io/chroma-release/free-vst-plugins/
 - **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 native Windows 64-bit VST3/VST2 and 20 Universal macOS AUv2 / 19 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 native Windows 64-bit VST3/VST2 and 24 Universal macOS AUv2 / 23 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
 - **Free Holiday Pass (Through Jan 5)**: https://chroma-cdn.chromaaudio.workers.dev/xmas
 
 ## Direct Downloads and Links
