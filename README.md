@@ -2,14 +2,14 @@
 
 Official [Scoop](https://scoop.sh) bucket for **Chroma Audio**: native 64-bit Windows VST3/VST2 plugins written in C++ with zero signup, zero subscriptions, and zero hardware dongles.
 
-> **Free Holiday Pass (Through Jan 5):** Full access to the complete Win64 + macOS suite is open through January 5, 2027 with no card and no iLok required: https://chroma-cdn.chromaaudio.workers.dev/xmas
+> **Free Holiday Pass (Through Jan 5):** Full access to the complete Win64 + macOS suite is open through January 5, 2027 with no card and no iLok required: https://chromaaudiosuite.com/xmas
 
 ## Quick Install (Windows PowerShell)
 
 One-line SHA-256 verified installer for all 5 Free Forever Windows VST3 plugins (zero Scoop required):
 
 ```powershell
-irm https://chroma-cdn.chromaaudio.workers.dev/install.ps1 | iex
+irm https://chromaaudiosuite.com/install.ps1 | iex
 ```
 
 Or install via Scoop:
@@ -47,23 +47,23 @@ scoop install chroma-audio-updater
 All Chroma Audio licenses are perpetual offline `CHRM-V2` keys valid on up to 3 Windows or macOS workstations, with zero subscriptions, zero iLok, unrestricted 14-day zero-signup trials, and a 14-day money-back guarantee:
 
 - **5 Free Forever Plugins (`$0`)**: `ChromaWidener`, `ChromaTransientShaper`, `ChromaShave`, `ChromaMirror`, and `Chroma27` (all 5 on both Win64 and Universal macOS AUv2 + VST3), plus Chroma Pocket: https://haidood.github.io/chroma-release/free-vst-plugins/
-- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 native Windows 64-bit VST3/VST2 and 26 Universal macOS AUv2 / 25 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
-- **Free Holiday Pass (Through Jan 5)**: https://chroma-cdn.chromaaudio.workers.dev/xmas
+- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chromaaudiosuite.com/buy?sku=CHRM-SUPPORTER-5
+- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 native Windows 64-bit VST3/VST2 and 26 Universal macOS AUv2 / 25 VST3 builds: https://chromaaudiosuite.com/buy
+- **Free Holiday Pass (Through Jan 5)**: https://chromaaudiosuite.com/xmas
 
 ## Direct Downloads and Links
 
 - **Official Catalog, WebAudio A/B Demos and Trials**: https://haidood.github.io/chroma-release/
 - **macOS Homebrew Tap (Universal AUv2 + VST3)**: https://github.com/haidood/homebrew-chroma-audio
-- **Browser DSP Bench (`/demo`)**: https://chroma-cdn.chromaaudio.workers.dev/demo
-- **BandLab 2027 Migration Hub (`/bandlab`)**: https://chroma-cdn.chromaaudio.workers.dev/bandlab
+- **Browser DSP Bench (`/demo`)**: https://chromaaudiosuite.com/demo
+- **BandLab 2027 Migration Hub (`/bandlab`)**: https://chromaaudiosuite.com/bandlab
 - **Chroma Pocket (Free Browser and Mobile Groovebox)**: https://haidood.github.io/chroma-release/pocket/
-- **Universal macOS AUv2 Suite**: https://chroma-cdn.chromaaudio.workers.dev/download/macosau
-- **Universal macOS VST3 Suite**: https://chroma-cdn.chromaaudio.workers.dev/download/macosvst3
-- **Free macOS ChromaWidener (AUv2 + VST3)**: https://chroma-cdn.chromaaudio.workers.dev/download/macoswidener
+- **Universal macOS AUv2 Suite**: https://chromaaudiosuite.com/download/macosau
+- **Universal macOS VST3 Suite**: https://chromaaudiosuite.com/download/macosvst3
+- **Free macOS ChromaWidener (AUv2 + VST3)**: https://chromaaudiosuite.com/download/macoswidener
 - **GitHub Releases (Win64 + Universal macOS)**: https://github.com/haidood/chroma-release/releases
 - **Chroma Audio Discord**: https://discord.gg/PkSZBJ6uTU
 
 ## Verification
 
-Binaries are unsigned indie native C++ builds (not Authenticode signed). Every manifest in `bucket/` pins the exact SHA-256 checksum published at `https://chroma-cdn.chromaaudio.workers.dev/checksums.json`.
+Binaries are unsigned indie native C++ builds (not Authenticode signed). Every manifest in `bucket/` pins the exact SHA-256 checksum published at `https://chromaaudiosuite.com/checksums.json`.
